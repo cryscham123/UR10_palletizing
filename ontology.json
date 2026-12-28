@@ -65,6 +65,28 @@
         "type": "strings"
       }
     },
+    "Layout": {
+      "status": {
+        "type": "string"
+      },
+      "orderFromRobot": {
+        "type": "strings"
+      },
+      "unverified": {
+        "type": "strings"
+      }
+    },
+    "Specification": {
+      "status": {
+        "type": "string"
+      },
+      "rule": {
+        "type": "string"
+      },
+      "check": {
+        "type": "string"
+      }
+    },
     "Study": {
       "status": {
         "type": "string"
@@ -80,6 +102,11 @@
   "relations": {
     "appliesTo": {
       "from": "Flow",
+      "to": "Workcell",
+      "required": true
+    },
+    "describes": {
+      "from": "Layout",
       "to": "Workcell",
       "required": true
     },
