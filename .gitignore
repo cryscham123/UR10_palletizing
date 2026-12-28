@@ -7,3 +7,8 @@ __pycache__/
 .omx/
 
 dist/
+
+# Local station, weights and diagnostics
+*.rdk
+*.pt
+RoboDK.debug.txt

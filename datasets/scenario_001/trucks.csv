@@ -1,0 +1,4 @@
+truck_id,arrival_time_s,departure_time_s,pallet_capacity
+T001,0,32,1
+T002,38,58,1
+T003,58,85,2
