@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "qr_label_total_mm": 70,
+  "types": {"S": [100, 80, 60], "M": [120, 100, 60]},
+  "boxes": [
+    {"id": "B01", "type": "S"},
+    {"id": "B02", "type": "M"},
+    {"id": "B03", "type": "S"}
+  ]
+}
