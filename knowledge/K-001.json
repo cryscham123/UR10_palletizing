@@ -1,0 +1,17 @@
+{
+  "id": "K-001",
+  "type": "Workcell",
+  "asOf": "2026-12-28",
+  "scope": "UR10 한 대가 두 팔레트와 별도 버퍼를 사용하는 구상이다. 지역별로 팔레트를 고정하지 않는다.",
+  "properties": {
+    "status": "기본 구상",
+    "robots": 1,
+    "palletPositions": 2,
+    "buffer": "용량이 제한된 임시 보관 공간"
+  },
+  "evidence": [
+    "S-001"
+  ],
+  "confidence": "기획 기록에 따른 비교 환경이다. 실제 배치와 치수는 미정이다.",
+  "relations": {}
+}
