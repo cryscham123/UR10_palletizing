@@ -1,1 +1,92 @@
-{"types": {}, "relations": {}}
+{
+  "types": {
+    "Workcell": {
+      "status": {
+        "type": "string"
+      },
+      "robots": {
+        "type": "integer",
+        "min": 1,
+        "unit": "대"
+      },
+      "palletPositions": {
+        "type": "integer",
+        "min": 1,
+        "unit": "곳"
+      },
+      "buffer": {
+        "type": "string"
+      }
+    },
+    "Flow": {
+      "status": {
+        "type": "string"
+      },
+      "observation": {
+        "type": "string"
+      },
+      "miss": {
+        "type": "string"
+      }
+    },
+    "Metric": {
+      "status": {
+        "type": "string"
+      },
+      "objective": {
+        "type": "string"
+      },
+      "unit": {
+        "type": "string"
+      },
+      "excluded": {
+        "type": "strings"
+      }
+    },
+    "Comparison": {
+      "status": {
+        "type": "string"
+      },
+      "baseline": {
+        "type": "string"
+      },
+      "candidates": {
+        "type": "strings"
+      },
+      "controls": {
+        "type": "strings"
+      }
+    },
+    "Scope": {
+      "status": {
+        "type": "string"
+      },
+      "topics": {
+        "type": "strings"
+      }
+    },
+    "Study": {
+      "status": {
+        "type": "string"
+      },
+      "method": {
+        "type": "string"
+      },
+      "limitation": {
+        "type": "string"
+      }
+    }
+  },
+  "relations": {
+    "appliesTo": {
+      "from": "Flow",
+      "to": "Workcell",
+      "required": true
+    },
+    "measures": {
+      "from": "Comparison",
+      "to": "Metric",
+      "required": true
+    }
+  }
+}
